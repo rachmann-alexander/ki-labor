@@ -15,6 +15,7 @@ Alle Themen können auf Bachelor- oder Masterniveau bearbeitet werden. Da sich d
 
 ## Themenliste Robotik & KI  (Prof. Poschmann)
 - Wie lassen sich GPT-Archtitekturen, insbesondere Vision Language Action Models im Bereich der Robotik implementieren? Anwendungen, theoretische Grundlagen, Umsetzung im Labor mit Roboterhardware
+  - Weiterführende Recherche: [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) — englisch- und chinesischsprachiger Index für VLA-Modelle, Robotik-Datensätze und Simulationsumgebungen.
 - Welche Möglichkeiten gibt es, Bilderkennungs-KI auf Edge Computing Devices einzusetzen? Grundlagen, Marktübersicht, Auswahl, Implementierung, Performance Untersuchung
 - Wie kann der Energieverbrauch durch den Einsatz von KI in der Fertigung gemessen und bewertet werden? Gibt es Möglichkeiten zur systematischen Systemgestaltung für die Zielgröße der Energieeffizienz? Grundlagen, Hardware-Software-Auswahl und Programierung, Statistische Versuchplanung und Experimente
 - Modellierung von Roboteranwendung im ROS-Framework, z.B. Weiterentwicklung eines Schankroboters
